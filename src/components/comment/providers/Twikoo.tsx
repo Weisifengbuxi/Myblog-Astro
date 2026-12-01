@@ -34,6 +34,24 @@ function writeProbeCache(ok: boolean) {
 }
 
 /**
+ * 解析评论端点。
+ *
+ * envId 配的是本站同源代理（`https://www.weisifengbuxi.top/twikoo`），但页面也可能从
+ * 裸域、预览域名打开 —— 如果某个域名恰好解析不了（比如 www 的 DNS 抖动），写死主机名
+ * 就会连带把评论拖死。所以对这种「同站代理」端点，只取路径、换成当前页面的 origin；
+ * 其他后端地址（例如以后改成 Netlify 的 `/.netlify/functions/twikoo`）原样使用。
+ */
+function resolveEndpoint(envId: string): string {
+  try {
+    const url = new URL(envId, window.location.origin);
+    if (!url.pathname.startsWith('/twikoo')) return envId;
+    return new URL(url.pathname, window.location.origin).href;
+  } catch {
+    return envId;
+  }
+}
+
+/**
  * 评论后端探活。
  *
  * Twikoo 的 `init()` 遇到网络/跨域失败不会抛异常，而是把它自己渲染成一行红字
@@ -104,8 +122,11 @@ export default function Twikoo() {
       // Clear container to avoid duplicate init (Twikoo has no destroy/update API)
       containerRef.current.innerHTML = '';
 
+      // 用当前页面 origin 上的同源代理端点，避免写死 www 后因某个域名解析不了而连累评论
+      const endpoint = resolveEndpoint(config.envId);
+
       // 后端不可用就先别挂 Twikoo，免得访客看到「请求被跨域策略拦截」这类原始报错
-      const reachable = await isBackendReachable(config.envId);
+      const reachable = await isBackendReachable(endpoint);
       if (!active) return;
       if (!reachable) {
         console.warn('[Twikoo] Comment backend unreachable, showing fallback notice.');
@@ -121,7 +142,7 @@ export default function Twikoo() {
         const { init } = await import('twikoo');
         if (!containerRef.current) return;
         await init({
-          envId: config.envId,
+          envId: endpoint,
           el: containerRef.current,
           region: config.region,
           path: config.path ?? window.location.pathname,
