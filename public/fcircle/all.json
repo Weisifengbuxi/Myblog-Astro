@@ -4,9 +4,23 @@
     "active_num": 15,
     "error_num": 2,
     "article_num": 261,
-    "last_updated_time": "2026-12-03 14:06:28"
+    "last_updated_time": "2026-12-04 09:24:01"
   },
   "article_data": [
+    {
+      "title": "AI搜索怎么被引用？Google官方给了五条建议",
+      "created": "2026-12-04 02:00",
+      "link": "https://mfy-lifeline.com/posts/c7d3a90e/",
+      "author": "孟凡宇 · Lifeline",
+      "avatar": "http://p2.music.126.net/x55FPD2xWTqmMIFjDKXogw==/109951163513084093.jpg?param=130y130"
+    },
+    {
+      "title": "Memos 升级把 API v1 砍了，说说广场这样迁过来",
+      "created": "2026-12-03 16:00",
+      "link": "https://dusays.com/posts/901/",
+      "author": "Teacher Du",
+      "avatar": "https://cdn.dusays.com/favicon.ico"
+    },
     {
       "title": "外贸独立站GEO怎么做？先立事实再挣引用",
       "created": "2026-11-30 02:00",
@@ -253,16 +267,16 @@
       "avatar": "http://p2.music.126.net/x55FPD2xWTqmMIFjDKXogw==/109951163513084093.jpg?param=130y130"
     },
     {
-      "title": "外贸独立站的搜索框，正在偷偷吃掉你的谷歌排名",
+      "title": "外贸独立站不会写代码？我用 AI 编程代理从模板到上线搭了一遍",
       "created": "2026-10-23 13:00",
-      "link": "https://mfy-lifeline.com/posts/26e86d24/",
+      "link": "https://mfy-lifeline.com/posts/8d3c1d31/",
       "author": "孟凡宇 · Lifeline",
       "avatar": "http://p2.music.126.net/x55FPD2xWTqmMIFjDKXogw==/109951163513084093.jpg?param=130y130"
     },
     {
-      "title": "外贸独立站不会写代码？我用 AI 编程代理从模板到上线搭了一遍",
+      "title": "外贸独立站的搜索框，正在偷偷吃掉你的谷歌排名",
       "created": "2026-10-23 13:00",
-      "link": "https://mfy-lifeline.com/posts/8d3c1d31/",
+      "link": "https://mfy-lifeline.com/posts/26e86d24/",
       "author": "孟凡宇 · Lifeline",
       "avatar": "http://p2.music.126.net/x55FPD2xWTqmMIFjDKXogw==/109951163513084093.jpg?param=130y130"
     },
@@ -286,13 +300,6 @@
       "link": "https://blog.zhheo.com/p/ij44odfx.html",
       "author": "张洪Heo",
       "avatar": "https://img.zhheo.com/i/67d8fa75943e4.webp"
-    },
-    {
-      "title": "外贸独立站怎么配 llms.txt 和 Schema？我给博客实操了一遍",
-      "created": "2026-10-21 13:00",
-      "link": "https://mfy-lifeline.com/posts/986539b5/",
-      "author": "孟凡宇 · Lifeline",
-      "avatar": "http://p2.music.126.net/x55FPD2xWTqmMIFjDKXogw==/109951163513084093.jpg?param=130y130"
     },
     {
       "title": "企鹅相册上手：把QQ空间里十几年的老照片搬回本地",
@@ -517,13 +524,6 @@
       "link": "https://blog.dimeta.top/archives/arch-linux-sunshine-sddm-x11-multidisplay-touch",
       "author": "洛元",
       "avatar": "https://blog.dimeta.top/upload/avatar.jpg"
-    },
-    {
-      "title": "开发者必备工具集:这 30 个工具让我的效率提升了 300%",
-      "created": "2026-08-05 16:00",
-      "link": "https://dusays.com/posts/881/",
-      "author": "Teacher Du",
-      "avatar": "https://cdn.dusays.com/favicon.ico"
     },
     {
       "title": "Arch Linux 下为 AUR 版 SVP 手动安装 RIFE Vulkan 引擎",
