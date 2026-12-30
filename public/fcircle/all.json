@@ -1,12 +1,19 @@
 {
   "statistical_data": {
     "friends_num": 17,
-    "active_num": 15,
-    "error_num": 2,
-    "article_num": 261,
-    "last_updated_time": "2026-12-29 22:56:51"
+    "active_num": 14,
+    "error_num": 3,
+    "article_num": 259,
+    "last_updated_time": "2026-12-30 04:05:52"
   },
   "article_data": [
+    {
+      "title": "小米 8 退役再就业：主线 Debian 13 7×24 服务器踩坑全记录",
+      "created": "2026-12-30 09:45",
+      "link": "https://blog.mcxiaochen.top/posts/mi8-debian-server/",
+      "author": "辰渊尘",
+      "avatar": "https://blog.mcxiaochen.top/favicon.ico"
+    },
     {
       "title": "品牌怎么进 AI 训练数据",
       "created": "2026-12-29 12:00",
@@ -468,20 +475,6 @@
       "link": "https://blog.liushen.fun/posts/6a6de263/",
       "author": "LiuShen",
       "avatar": "https://blog.liushen.fun/info/avatar.ico"
-    },
-    {
-      "title": "不打无准备之仗：Altcha如何为Typecho保驾护航",
-      "created": "2026-09-05 17:56",
-      "link": "https://xiedada.net/blog/3.html",
-      "author": "谢大大",
-      "avatar": "https://images.weserv.nl/?url=https://cdn.jsdelivr.net/gh/Weisifengbuxi/tuchuang@main/img/youlian1.jpg"
-    },
-    {
-      "title": "欢迎使用 Typecho",
-      "created": "2026-09-05 17:47",
-      "link": "https://xiedada.net/blog/1.html",
-      "author": "谢大大",
-      "avatar": "https://images.weserv.nl/?url=https://cdn.jsdelivr.net/gh/Weisifengbuxi/tuchuang@main/img/youlian1.jpg"
     },
     {
       "title": "Web 应用常见漏洞与防御:OWASP Top 10 实战讲解",
@@ -1096,13 +1089,6 @@
       "title": "安知鱼主题实现友链状态前端显示",
       "created": "2025-09-16 00:00",
       "link": "https://blog.mcxiaochen.top/posts/p1c0fbc06/",
-      "author": "辰渊尘",
-      "avatar": "https://blog.mcxiaochen.top/favicon.ico"
-    },
-    {
-      "title": "我敲！优选DNS牛大了",
-      "created": "2025-09-15 00:00",
-      "link": "https://blog.mcxiaochen.top/posts/p69eaef80/",
       "author": "辰渊尘",
       "avatar": "https://blog.mcxiaochen.top/favicon.ico"
     },
